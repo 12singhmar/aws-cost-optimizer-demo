@@ -29,7 +29,7 @@ export default function App() {
           <button className={page === 'checker' ? 'active' : ''} onClick={() => setPage('checker')}>Cost checker</button>
         </nav>
         <span className="status">
-          {status?.connected ? `Connected: ${status.account}` : 'Not connected'}
+          <i className={`dot ${status?.connected ? 'on' : ''}`} />{status?.connected ? `Connected: ${status.account}` : 'Not connected'}
           <button className={status?.connected ? "" : "primary"} onClick={() => setShowConnect(true)}>{status?.connected ? 'Change' : 'Connect AWS'}</button>
         </span>
       </header>

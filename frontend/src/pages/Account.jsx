@@ -35,25 +35,110 @@ function ConfirmFix({ finding, scanId, onCancel, onDone }) {
   )
 }
 
+// counts a number up from 0 when it changes, so the totals feel alive
+function useCountUp(target, ms = 900) {
+  const [value, setValue] = useState(0)
+  const frame = useRef()
+  useEffect(() => {
+    const start = performance.now()
+    const tick = (now) => {
+      const t = Math.min(1, (now - start) / ms)
+      setValue(target * (1 - Math.pow(1 - t, 3)))
+      if (t < 1) frame.current = requestAnimationFrame(tick)
+    }
+    frame.current = requestAnimationFrame(tick)
+    return () => cancelAnimationFrame(frame.current)
+  }, [target, ms])
+  return value
+}
+
+const SHORT = { instance: 'EC2', volume: 'EBS', elastic_ip: 'IP', snapshot: 'SNAP', nat_gateway: 'NAT', load_balancer: 'ELB' }
+
+function RegionBars({ byRegion }) {
+  const rows = Object.entries(byRegion).slice(0, 6)
+  const max = Math.max(...rows.map(([, c]) => c), 1)
+  if (rows.length === 0) return null
+  return (
+    <div className="regions">
+      {rows.map(([region, cost], i) => (
+        <div className="region-row" key={region} style={{ animationDelay: `${i * 60}ms` }}>
+          <span className="region-name">{region}</span>
+          <span className="bar"><i style={{ width: `${(cost / max) * 100}%` }} /></span>
+          <span className="region-cost">{money(cost)}</span>
+        </div>
+      ))}
+    </div>
+  )
+}
+
+function Hero({ report }) {
+  const total = useCountUp(report.monthly_total)
+  const waste = useCountUp(report.monthly_waste)
+  const count = Math.round(useCountUp(report.findings.length, 600))
+  const share = report.monthly_total ? Math.min(100, (report.monthly_waste / report.monthly_total) * 100) : 0
+  return (
+    <div className="hero">
+      <div className="hero-main">
+        <span className="hero-label">You are wasting every month</span>
+        <b className="hero-waste">{money(waste)}</b>
+        <div className="meter"><i style={{ width: `${share}%` }} /></div>
+        <span className="hero-sub">{share.toFixed(0)}% of your bill{report.monthly_waste > 0 && <> &middot; {money(report.monthly_waste * 12)} a year</>}</span>
+      </div>
+      <div className="hero-side">
+        <div><span className="hero-label">Total per month</span><b>{money(total)}</b></div>
+        <div><span className="hero-label">Problems found</span><b>{count}</b></div>
+      </div>
+    </div>
+  )
+}
+
+const KIND_COLORS = { nat_gateway: '#c2410c', load_balancer: '#2563eb', elastic_ip: '#0e7490', volume: '#0b6e4f', snapshot: '#a16207', instance: '#334155' }
+
+function WasteDonut({ findings }) {
+  const sums = {}
+  for (const f of findings) sums[f.kind] = (sums[f.kind] || 0) + f.monthly_cost
+  const total = Object.values(sums).reduce((a, b) => a + b, 0)
+  if (!total) return <p className="muted small">No waste to split.</p>
+  let at = 0
+  const parts = Object.entries(sums).sort((a, b) => b[1] - a[1]).map(([kind, v]) => {
+    const from = at
+    at += (v / total) * 100
+    return { kind, v, from, to: at }
+  })
+  const gradient = parts.map((p) => `${KIND_COLORS[p.kind]} ${p.from}% ${p.to}%`).join(', ')
+  return (
+    <div className="donut-wrap">
+      <div className="donut" style={{ background: `conic-gradient(${gradient})` }}>
+        <div className="donut-hole"><b>{findings.length}</b><span>problems</span></div>
+      </div>
+      <ul className="legend">
+        {parts.map((p) => (
+          <li key={p.kind}><i style={{ background: KIND_COLORS[p.kind] }} />{KIND_NAMES[p.kind]}<b>{Math.round(((p.to - p.from)))}%</b></li>
+        ))}
+      </ul>
+    </div>
+  )
+}
+
 function Results({ report, onFix }) {
   const [open, setOpen] = useState(null)
   const [showAll, setShowAll] = useState(false)
 
   return (
     <>
-      <div className="stats">
-        <div><span>Cost per month</span><b>{money(report.monthly_total)}</b></div>
-        <div><span>Wasted per month</span><b className="red">{money(report.monthly_waste)}</b></div>
-        <div><span>Problems</span><b>{report.findings.length}</b></div>
+      <Hero report={report} />
+      <div className="split">
+        <div><h2>Where your money goes</h2><RegionBars byRegion={report.by_region} /></div>
+        <div><h2>Waste by type</h2><WasteDonut findings={report.findings} /></div>
       </div>
       <p className="muted small">
         Scanned {new Date(report.scan.scanned_at).toLocaleString()}, {report.scan.regions} regions
       </p>
 
       <h2>Problems found</h2>
-      {report.findings.length === 0 ? <p>No waste found.</p> : (
+      {report.findings.length === 0 ? <p className="ok">Nothing is being wasted. All good.</p> : (
         <table>
-          <thead><tr><th>What to do</th><th className="num">Saving per month</th><th /></tr></thead>
+          <thead className="problems-head"><tr><th>What to do</th><th className="num">Saving per month</th><th /></tr></thead>
           <tbody>
             {report.findings.map((f) => (
               <FindingRows key={f.resource_id} f={f} open={open === f.resource_id}
@@ -114,11 +199,12 @@ function FindingRows({ f, open, onToggle, onFix }) {
       <tr>
         <td>
           <button className="link-like" onClick={onToggle} aria-label="Show details">{open ? '-' : '+'}</button>{' '}
-          {f.recommendation} <span className="tag">{f.rule}</span>
+          <span className={`kind k-${f.kind}`}>{SHORT[f.kind]}</span>{f.recommendation} <span className="tag">{f.rule}</span>
         </td>
-        <td className="num">{money(f.monthly_cost)}</td>
+        <td className="num"><span className="pill">{money(f.monthly_cost)}</span></td>
         <td>
           {f.fix_action && onFix && <button className="delete" onClick={() => onFix(f)}>{f.fix_label}</button>}
+          {f.fix_action && !onFix && <button className="delete" disabled title="Connect AWS to fix this">{f.fix_label}</button>}
           {!f.fix_action && <span className="small">{f.fix_label}</span>}
         </td>
       </tr>
@@ -172,7 +258,7 @@ function Watch() {
 
   if (!guard) return null
   return (
-    <div className="box">
+    <div className={`box ${guard.running ? "running" : ""}`}>
       <div className="row">
         <b>Watch for new costs</b>
         <button className={guard.running ? '' : 'primary'} onClick={toggle}>{guard.running ? 'Stop watching' : 'Start watching'}</button>
@@ -279,9 +365,9 @@ export default function Account({ status, scans, onConnect, onScanned }) {
       )}
 
       {error && <p className="error">{error}</p>}
-      {message && <p className="ok">{message}</p>}
+      {message && <div className="toast" key={message}>{message}</div>}
       {status?.connected && <Watch />}
-      {!report && !busy && <p className="muted">No scan yet.</p>}
+      {!report && !busy && <p className="muted">No scan yet. Click Scan all regions to see where your money goes.</p>}
       {report && <Changes scanId={report.scan.id} />}
       {report && <Results report={report} onFix={status?.connected ? setConfirming : null} />}
 
