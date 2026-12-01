@@ -34,14 +34,14 @@ export default function App() {
         </span>
       </header>
 
-      <main>
+      <main key={page}>
         {info?.test_mode && <p className="notice">Test mode: fake AWS on this computer, not a real account.</p>}
         {error && <p className="error">{error}</p>}
         {info && page === 'account' && (
           <Account status={status} scans={info.scans} onConnect={() => setShowConnect(true)} onScanned={loadInfo} />
         )}
         {info && page === 'checker' && <Checker regions={info.regions} />}
-        {info && <p className="muted small">$1 = ₹{info.usd_to_inr} ({info.usd_to_inr_date})</p>}
+        {info && <p className="site-foot"><span>Prices from the official AWS Price List</span><span>$1 = ₹{info.usd_to_inr} ({info.usd_to_inr_date})</span><span>Read-only scan, fixes only after you confirm</span></p>}
       </main>
 
       {showConnect && <ConnectDialog onClose={() => setShowConnect(false)} onConnected={setStatus} />}
