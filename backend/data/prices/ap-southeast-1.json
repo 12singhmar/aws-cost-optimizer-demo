@@ -1,0 +1,1165 @@
+{
+ "fetched_at": "2026-11-28T19:49:03+00:00",
+ "instances": {
+  "c5.12xlarge": {
+   "description": "$2.352 per On Demand Linux c5.12xlarge Instance Hour",
+   "memory_gib": 96.0,
+   "sku": "CQURNK8H5QX7SZF2",
+   "usd_per_hour": 2.352,
+   "vcpu": 48
+  },
+  "c5.18xlarge": {
+   "description": "$3.528 per On Demand Linux c5.18xlarge Instance Hour",
+   "memory_gib": 144.0,
+   "sku": "3E7YWB4B2EEBEDN7",
+   "usd_per_hour": 3.528,
+   "vcpu": 72
+  },
+  "c5.24xlarge": {
+   "description": "$4.704 per On Demand Linux c5.24xlarge Instance Hour",
+   "memory_gib": 192.0,
+   "sku": "89YU6ZRTZAK6T895",
+   "usd_per_hour": 4.704,
+   "vcpu": 96
+  },
+  "c5.2xlarge": {
+   "description": "$0.392 per On Demand Linux c5.2xlarge Instance Hour",
+   "memory_gib": 16.0,
+   "sku": "XK3UK323TNH56729",
+   "usd_per_hour": 0.392,
+   "vcpu": 8
+  },
+  "c5.4xlarge": {
+   "description": "$0.784 per On Demand Linux c5.4xlarge Instance Hour",
+   "memory_gib": 32.0,
+   "sku": "ZXNBDQWJFA2WNX68",
+   "usd_per_hour": 0.784,
+   "vcpu": 16
+  },
+  "c5.9xlarge": {
+   "description": "$1.764 per On Demand Linux c5.9xlarge Instance Hour",
+   "memory_gib": 72.0,
+   "sku": "DY4B9YDDBE3ZPMZE",
+   "usd_per_hour": 1.764,
+   "vcpu": 36
+  },
+  "c5.large": {
+   "description": "$0.098 per On Demand Linux c5.large Instance Hour",
+   "memory_gib": 4.0,
+   "sku": "CFWCMJ4Z92W6JTBS",
+   "usd_per_hour": 0.098,
+   "vcpu": 2
+  },
+  "c5.xlarge": {
+   "description": "$0.196 per On Demand Linux c5.xlarge Instance Hour",
+   "memory_gib": 8.0,
+   "sku": "ANYZEEC33ZKVVTYB",
+   "usd_per_hour": 0.196,
+   "vcpu": 4
+  },
+  "c6g.12xlarge": {
+   "description": "$1.8816 per On Demand Linux c6g.12xlarge Instance Hour",
+   "memory_gib": 96.0,
+   "sku": "R4EQH53JAPMKT9M5",
+   "usd_per_hour": 1.8816,
+   "vcpu": 48
+  },
+  "c6g.16xlarge": {
+   "description": "$2.5088 per On Demand Linux c6g.16xlarge Instance Hour",
+   "memory_gib": 128.0,
+   "sku": "Q85D8HEZRAK66BAV",
+   "usd_per_hour": 2.5088,
+   "vcpu": 64
+  },
+  "c6g.2xlarge": {
+   "description": "$0.3136 per On Demand Linux c6g.2xlarge Instance Hour",
+   "memory_gib": 16.0,
+   "sku": "BEST4C48U3UWDJCA",
+   "usd_per_hour": 0.3136,
+   "vcpu": 8
+  },
+  "c6g.4xlarge": {
+   "description": "$0.6272 per On Demand Linux c6g.4xlarge Instance Hour",
+   "memory_gib": 32.0,
+   "sku": "WZTZ7VYWGR7MUXEV",
+   "usd_per_hour": 0.6272,
+   "vcpu": 16
+  },
+  "c6g.8xlarge": {
+   "description": "$1.2544 per On Demand Linux c6g.8xlarge Instance Hour",
+   "memory_gib": 64.0,
+   "sku": "MXCYP9FMYWZ6G4D3",
+   "usd_per_hour": 1.2544,
+   "vcpu": 32
+  },
+  "c6g.large": {
+   "description": "$0.0784 per On Demand Linux c6g.large Instance Hour",
+   "memory_gib": 4.0,
+   "sku": "S8YENJXG65N8RV8A",
+   "usd_per_hour": 0.0784,
+   "vcpu": 2
+  },
+  "c6g.medium": {
+   "description": "$0.0392 per On Demand Linux c6g.medium Instance Hour",
+   "memory_gib": 2.0,
+   "sku": "QMS9F7UVUS5E3RZ8",
+   "usd_per_hour": 0.0392,
+   "vcpu": 1
+  },
+  "c6g.xlarge": {
+   "description": "$0.1568 per On Demand Linux c6g.xlarge Instance Hour",
+   "memory_gib": 8.0,
+   "sku": "GQSMJHD2VH4TY8SZ",
+   "usd_per_hour": 0.1568,
+   "vcpu": 4
+  },
+  "c6i.12xlarge": {
+   "description": "$2.352 per On Demand Linux c6i.12xlarge Instance Hour",
+   "memory_gib": 96.0,
+   "sku": "JE87F8H74NZCW86H",
+   "usd_per_hour": 2.352,
+   "vcpu": 48
+  },
+  "c6i.16xlarge": {
+   "description": "$3.136 per On Demand Linux c6i.16xlarge Instance Hour",
+   "memory_gib": 128.0,
+   "sku": "YH6M2HQ8PWMYYAQ8",
+   "usd_per_hour": 3.136,
+   "vcpu": 64
+  },
+  "c6i.24xlarge": {
+   "description": "$4.704 per On Demand Linux c6i.24xlarge Instance Hour",
+   "memory_gib": 192.0,
+   "sku": "E8ZW9PZZANHRAUNB",
+   "usd_per_hour": 4.704,
+   "vcpu": 96
+  },
+  "c6i.2xlarge": {
+   "description": "$0.392 per On Demand Linux c6i.2xlarge Instance Hour",
+   "memory_gib": 16.0,
+   "sku": "558MXFSRZMHVCBQR",
+   "usd_per_hour": 0.392,
+   "vcpu": 8
+  },
+  "c6i.32xlarge": {
+   "description": "$6.272 per On Demand Linux c6i.32xlarge Instance Hour",
+   "memory_gib": 256.0,
+   "sku": "58TGEXT3ZH2ZTYK8",
+   "usd_per_hour": 6.272,
+   "vcpu": 128
+  },
+  "c6i.4xlarge": {
+   "description": "$0.784 per On Demand Linux c6i.4xlarge Instance Hour",
+   "memory_gib": 32.0,
+   "sku": "XBJ537FR96GD59WG",
+   "usd_per_hour": 0.784,
+   "vcpu": 16
+  },
+  "c6i.8xlarge": {
+   "description": "$1.568 per On Demand Linux c6i.8xlarge Instance Hour",
+   "memory_gib": 64.0,
+   "sku": "CHWCWF2FBST3GHHK",
+   "usd_per_hour": 1.568,
+   "vcpu": 32
+  },
+  "c6i.large": {
+   "description": "$0.098 per On Demand Linux c6i.large Instance Hour",
+   "memory_gib": 4.0,
+   "sku": "UPYXX6A6MGP4W9X7",
+   "usd_per_hour": 0.098,
+   "vcpu": 2
+  },
+  "c6i.xlarge": {
+   "description": "$0.196 per On Demand Linux c6i.xlarge Instance Hour",
+   "memory_gib": 8.0,
+   "sku": "PVWWY5T89TFUAAHE",
+   "usd_per_hour": 0.196,
+   "vcpu": 4
+  },
+  "c7g.12xlarge": {
+   "description": "$1.9992 per On Demand Linux c7g.12xlarge Instance Hour",
+   "memory_gib": 96.0,
+   "sku": "SJEN6TJ399VWHETA",
+   "usd_per_hour": 1.9992,
+   "vcpu": 48
+  },
+  "c7g.16xlarge": {
+   "description": "$2.6656 per On Demand Linux c7g.16xlarge Instance Hour",
+   "memory_gib": 128.0,
+   "sku": "289PC9X6D3MRZ4QH",
+   "usd_per_hour": 2.6656,
+   "vcpu": 64
+  },
+  "c7g.2xlarge": {
+   "description": "$0.3332 per On Demand Linux c7g.2xlarge Instance Hour",
+   "memory_gib": 16.0,
+   "sku": "4JR4QBYT9QCS66T6",
+   "usd_per_hour": 0.3332,
+   "vcpu": 8
+  },
+  "c7g.4xlarge": {
+   "description": "$0.6664 per On Demand Linux c7g.4xlarge Instance Hour",
+   "memory_gib": 32.0,
+   "sku": "54JZ3HJC9V54F788",
+   "usd_per_hour": 0.6664,
+   "vcpu": 16
+  },
+  "c7g.8xlarge": {
+   "description": "$1.3328 per On Demand Linux c7g.8xlarge Instance Hour",
+   "memory_gib": 64.0,
+   "sku": "EN5VVCC84AGA5K53",
+   "usd_per_hour": 1.3328,
+   "vcpu": 32
+  },
+  "c7g.large": {
+   "description": "$0.0833 per On Demand Linux c7g.large Instance Hour",
+   "memory_gib": 4.0,
+   "sku": "9K9S97KN6465NW2E",
+   "usd_per_hour": 0.0833,
+   "vcpu": 2
+  },
+  "c7g.medium": {
+   "description": "$0.0417 per On Demand Linux c7g.medium Instance Hour",
+   "memory_gib": 2.0,
+   "sku": "SCY7BR6TSQQM78Z7",
+   "usd_per_hour": 0.0417,
+   "vcpu": 1
+  },
+  "c7g.xlarge": {
+   "description": "$0.1666 per On Demand Linux c7g.xlarge Instance Hour",
+   "memory_gib": 8.0,
+   "sku": "VQF3RE3DCQMDVZ7W",
+   "usd_per_hour": 0.1666,
+   "vcpu": 4
+  },
+  "c7i.12xlarge": {
+   "description": "$2.4696 per On Demand Linux c7i.12xlarge Instance Hour",
+   "memory_gib": 96.0,
+   "sku": "URVP9PMJV7N3846V",
+   "usd_per_hour": 2.4696,
+   "vcpu": 48
+  },
+  "c7i.16xlarge": {
+   "description": "$3.2928 per On Demand Linux c7i.16xlarge Instance Hour",
+   "memory_gib": 128.0,
+   "sku": "WTZWM5SNMDT4ZU9V",
+   "usd_per_hour": 3.2928,
+   "vcpu": 64
+  },
+  "c7i.24xlarge": {
+   "description": "$4.9392 per On Demand Linux c7i.24xlarge Instance Hour",
+   "memory_gib": 192.0,
+   "sku": "46GEW6Y5Z55DTD86",
+   "usd_per_hour": 4.9392,
+   "vcpu": 96
+  },
+  "c7i.2xlarge": {
+   "description": "$0.4116 per On Demand Linux c7i.2xlarge Instance Hour",
+   "memory_gib": 16.0,
+   "sku": "3XYMP49R4PHJEXJV",
+   "usd_per_hour": 0.4116,
+   "vcpu": 8
+  },
+  "c7i.48xlarge": {
+   "description": "$9.8784 per On Demand Linux c7i.48xlarge Instance Hour",
+   "memory_gib": 384.0,
+   "sku": "RYSJW4JWCA7Z25MP",
+   "usd_per_hour": 9.8784,
+   "vcpu": 192
+  },
+  "c7i.4xlarge": {
+   "description": "$0.8232 per On Demand Linux c7i.4xlarge Instance Hour",
+   "memory_gib": 32.0,
+   "sku": "EVMM2GPFZN7ZGNJ6",
+   "usd_per_hour": 0.8232,
+   "vcpu": 16
+  },
+  "c7i.8xlarge": {
+   "description": "$1.6464 per On Demand Linux c7i.8xlarge Instance Hour",
+   "memory_gib": 64.0,
+   "sku": "MCV9KN2HUWX3EHR4",
+   "usd_per_hour": 1.6464,
+   "vcpu": 32
+  },
+  "c7i.large": {
+   "description": "$0.1029 per On Demand Linux c7i.large Instance Hour",
+   "memory_gib": 4.0,
+   "sku": "V39BJCZMX5836SN4",
+   "usd_per_hour": 0.1029,
+   "vcpu": 2
+  },
+  "c7i.xlarge": {
+   "description": "$0.2058 per On Demand Linux c7i.xlarge Instance Hour",
+   "memory_gib": 8.0,
+   "sku": "ZBB6F9AXSW9H86HD",
+   "usd_per_hour": 0.2058,
+   "vcpu": 4
+  },
+  "m5.12xlarge": {
+   "description": "$2.88 per On Demand Linux m5.12xlarge Instance Hour",
+   "memory_gib": 192.0,
+   "sku": "7XD9NKMZWDGNKUXF",
+   "usd_per_hour": 2.88,
+   "vcpu": 48
+  },
+  "m5.16xlarge": {
+   "description": "$3.84 per On Demand Linux m5.16xlarge Instance Hour",
+   "memory_gib": 256.0,
+   "sku": "TP2WJCU2NQ47P3S2",
+   "usd_per_hour": 3.84,
+   "vcpu": 64
+  },
+  "m5.24xlarge": {
+   "description": "$5.76 per On Demand Linux m5.24xlarge Instance Hour",
+   "memory_gib": 384.0,
+   "sku": "6NGRRR9CKP457WZB",
+   "usd_per_hour": 5.76,
+   "vcpu": 96
+  },
+  "m5.2xlarge": {
+   "description": "$0.48 per On Demand Linux m5.2xlarge Instance Hour",
+   "memory_gib": 32.0,
+   "sku": "VCCKNYURW3SX8D6J",
+   "usd_per_hour": 0.48,
+   "vcpu": 8
+  },
+  "m5.4xlarge": {
+   "description": "$0.96 per On Demand Linux m5.4xlarge Instance Hour",
+   "memory_gib": 64.0,
+   "sku": "SD9XDMQX6ZX5F92E",
+   "usd_per_hour": 0.96,
+   "vcpu": 16
+  },
+  "m5.8xlarge": {
+   "description": "$1.92 per On Demand Linux m5.8xlarge Instance Hour",
+   "memory_gib": 128.0,
+   "sku": "RF2KD9FHT6329R4R",
+   "usd_per_hour": 1.92,
+   "vcpu": 32
+  },
+  "m5.large": {
+   "description": "$0.12 per On Demand Linux m5.large Instance Hour",
+   "memory_gib": 8.0,
+   "sku": "XSXMGMXPBTAVPRF4",
+   "usd_per_hour": 0.12,
+   "vcpu": 2
+  },
+  "m5.xlarge": {
+   "description": "$0.24 per On Demand Linux m5.xlarge Instance Hour",
+   "memory_gib": 16.0,
+   "sku": "Y7WGCXGA4G2JJPB2",
+   "usd_per_hour": 0.24,
+   "vcpu": 4
+  },
+  "m6g.12xlarge": {
+   "description": "$2.304 per On Demand Linux m6g.12xlarge Instance Hour",
+   "memory_gib": 192.0,
+   "sku": "5QP9DKN7REDFQJ77",
+   "usd_per_hour": 2.304,
+   "vcpu": 48
+  },
+  "m6g.16xlarge": {
+   "description": "$3.072 per On Demand Linux m6g.16xlarge Instance Hour",
+   "memory_gib": 256.0,
+   "sku": "AEGUFE452MSV8CQJ",
+   "usd_per_hour": 3.072,
+   "vcpu": 64
+  },
+  "m6g.2xlarge": {
+   "description": "$0.384 per On Demand Linux m6g.2xlarge Instance Hour",
+   "memory_gib": 32.0,
+   "sku": "5NGQPTS8JPQE4MR4",
+   "usd_per_hour": 0.384,
+   "vcpu": 8
+  },
+  "m6g.4xlarge": {
+   "description": "$0.768 per On Demand Linux m6g.4xlarge Instance Hour",
+   "memory_gib": 64.0,
+   "sku": "EY7G2W49MUG2C8V7",
+   "usd_per_hour": 0.768,
+   "vcpu": 16
+  },
+  "m6g.8xlarge": {
+   "description": "$1.536 per On Demand Linux m6g.8xlarge Instance Hour",
+   "memory_gib": 128.0,
+   "sku": "5JUM8RDDCH7WY63G",
+   "usd_per_hour": 1.536,
+   "vcpu": 32
+  },
+  "m6g.large": {
+   "description": "$0.096 per On Demand Linux m6g.large Instance Hour",
+   "memory_gib": 8.0,
+   "sku": "ZEJYNNMTNCCQGWH6",
+   "usd_per_hour": 0.096,
+   "vcpu": 2
+  },
+  "m6g.medium": {
+   "description": "$0.048 per On Demand Linux m6g.medium Instance Hour",
+   "memory_gib": 4.0,
+   "sku": "R43D258R4ND36GGH",
+   "usd_per_hour": 0.048,
+   "vcpu": 1
+  },
+  "m6g.xlarge": {
+   "description": "$0.192 per On Demand Linux m6g.xlarge Instance Hour",
+   "memory_gib": 16.0,
+   "sku": "KQMCG26J4SGH8XKY",
+   "usd_per_hour": 0.192,
+   "vcpu": 4
+  },
+  "m6i.12xlarge": {
+   "description": "$2.88 per On Demand Linux m6i.12xlarge Instance Hour",
+   "memory_gib": 192.0,
+   "sku": "82WKKJSNYDUW5XYV",
+   "usd_per_hour": 2.88,
+   "vcpu": 48
+  },
+  "m6i.16xlarge": {
+   "description": "$3.84 per On Demand Linux m6i.16xlarge Instance Hour",
+   "memory_gib": 256.0,
+   "sku": "A5NP37FQQENAZ5R8",
+   "usd_per_hour": 3.84,
+   "vcpu": 64
+  },
+  "m6i.24xlarge": {
+   "description": "$5.76 per On Demand Linux m6i.24xlarge Instance Hour",
+   "memory_gib": 384.0,
+   "sku": "ZNMDYVJUWATNHSYE",
+   "usd_per_hour": 5.76,
+   "vcpu": 96
+  },
+  "m6i.2xlarge": {
+   "description": "$0.48 per On Demand Linux m6i.2xlarge Instance Hour",
+   "memory_gib": 32.0,
+   "sku": "P2JPWRND2W5S57D7",
+   "usd_per_hour": 0.48,
+   "vcpu": 8
+  },
+  "m6i.32xlarge": {
+   "description": "$7.68 per On Demand Linux m6i.32xlarge Instance Hour",
+   "memory_gib": 512.0,
+   "sku": "CN4KX3EWX62VGF7G",
+   "usd_per_hour": 7.68,
+   "vcpu": 128
+  },
+  "m6i.4xlarge": {
+   "description": "$0.96 per On Demand Linux m6i.4xlarge Instance Hour",
+   "memory_gib": 64.0,
+   "sku": "RYUSVM3S7TCCQF4J",
+   "usd_per_hour": 0.96,
+   "vcpu": 16
+  },
+  "m6i.8xlarge": {
+   "description": "$1.92 per On Demand Linux m6i.8xlarge Instance Hour",
+   "memory_gib": 128.0,
+   "sku": "YWDP7HB8H5449ZB7",
+   "usd_per_hour": 1.92,
+   "vcpu": 32
+  },
+  "m6i.large": {
+   "description": "$0.12 per On Demand Linux m6i.large Instance Hour",
+   "memory_gib": 8.0,
+   "sku": "822PZ4YJWTNA96CQ",
+   "usd_per_hour": 0.12,
+   "vcpu": 2
+  },
+  "m6i.xlarge": {
+   "description": "$0.24 per On Demand Linux m6i.xlarge Instance Hour",
+   "memory_gib": 16.0,
+   "sku": "Y8SGRM9RZ7H69RQ3",
+   "usd_per_hour": 0.24,
+   "vcpu": 4
+  },
+  "m7g.12xlarge": {
+   "description": "$2.448 per On Demand Linux m7g.12xlarge Instance Hour",
+   "memory_gib": 192.0,
+   "sku": "U28K6Q3WUGRA9XZW",
+   "usd_per_hour": 2.448,
+   "vcpu": 48
+  },
+  "m7g.16xlarge": {
+   "description": "$3.264 per On Demand Linux m7g.16xlarge Instance Hour",
+   "memory_gib": 256.0,
+   "sku": "6J92893JP3NBTFHH",
+   "usd_per_hour": 3.264,
+   "vcpu": 64
+  },
+  "m7g.2xlarge": {
+   "description": "$0.408 per On Demand Linux m7g.2xlarge Instance Hour",
+   "memory_gib": 32.0,
+   "sku": "GGUT3TPH9JJTS4S8",
+   "usd_per_hour": 0.408,
+   "vcpu": 8
+  },
+  "m7g.4xlarge": {
+   "description": "$0.816 per On Demand Linux m7g.4xlarge Instance Hour",
+   "memory_gib": 64.0,
+   "sku": "X2GVCXTN8XFCYHXN",
+   "usd_per_hour": 0.816,
+   "vcpu": 16
+  },
+  "m7g.8xlarge": {
+   "description": "$1.632 per On Demand Linux m7g.8xlarge Instance Hour",
+   "memory_gib": 128.0,
+   "sku": "B5EQRMQCQNZGEYNB",
+   "usd_per_hour": 1.632,
+   "vcpu": 32
+  },
+  "m7g.large": {
+   "description": "$0.102 per On Demand Linux m7g.large Instance Hour",
+   "memory_gib": 8.0,
+   "sku": "JG4ZKG7AYPEUPDCQ",
+   "usd_per_hour": 0.102,
+   "vcpu": 2
+  },
+  "m7g.medium": {
+   "description": "$0.051 per On Demand Linux m7g.medium Instance Hour",
+   "memory_gib": 4.0,
+   "sku": "4V6S82BSX7NMNNCX",
+   "usd_per_hour": 0.051,
+   "vcpu": 1
+  },
+  "m7g.xlarge": {
+   "description": "$0.204 per On Demand Linux m7g.xlarge Instance Hour",
+   "memory_gib": 16.0,
+   "sku": "22G4F9UR5TV3MRZN",
+   "usd_per_hour": 0.204,
+   "vcpu": 4
+  },
+  "m7i.12xlarge": {
+   "description": "$3.024 per On Demand Linux m7i.12xlarge Instance Hour",
+   "memory_gib": 192.0,
+   "sku": "6BNZ2X8QA3ATQ73S",
+   "usd_per_hour": 3.024,
+   "vcpu": 48
+  },
+  "m7i.16xlarge": {
+   "description": "$4.032 per On Demand Linux m7i.16xlarge Instance Hour",
+   "memory_gib": 256.0,
+   "sku": "9XQSWCMK5X93MNDA",
+   "usd_per_hour": 4.032,
+   "vcpu": 64
+  },
+  "m7i.24xlarge": {
+   "description": "$6.048 per On Demand Linux m7i.24xlarge Instance Hour",
+   "memory_gib": 384.0,
+   "sku": "ARZX9QU6BD2CU852",
+   "usd_per_hour": 6.048,
+   "vcpu": 96
+  },
+  "m7i.2xlarge": {
+   "description": "$0.504 per On Demand Linux m7i.2xlarge Instance Hour",
+   "memory_gib": 32.0,
+   "sku": "7HQ4D7EQBCCCEJUH",
+   "usd_per_hour": 0.504,
+   "vcpu": 8
+  },
+  "m7i.48xlarge": {
+   "description": "$12.096 per On Demand Linux m7i.48xlarge Instance Hour",
+   "memory_gib": 768.0,
+   "sku": "8ZDMAQ7M76WNFF37",
+   "usd_per_hour": 12.096,
+   "vcpu": 192
+  },
+  "m7i.4xlarge": {
+   "description": "$1.008 per On Demand Linux m7i.4xlarge Instance Hour",
+   "memory_gib": 64.0,
+   "sku": "D29PBNYHVV49TWWG",
+   "usd_per_hour": 1.008,
+   "vcpu": 16
+  },
+  "m7i.8xlarge": {
+   "description": "$2.016 per On Demand Linux m7i.8xlarge Instance Hour",
+   "memory_gib": 128.0,
+   "sku": "HYM837NMKAK2MJED",
+   "usd_per_hour": 2.016,
+   "vcpu": 32
+  },
+  "m7i.large": {
+   "description": "$0.126 per On Demand Linux m7i.large Instance Hour",
+   "memory_gib": 8.0,
+   "sku": "HCE2YHVPFUJP7U7H",
+   "usd_per_hour": 0.126,
+   "vcpu": 2
+  },
+  "m7i.xlarge": {
+   "description": "$0.252 per On Demand Linux m7i.xlarge Instance Hour",
+   "memory_gib": 16.0,
+   "sku": "8F8DXE26HY22XZPU",
+   "usd_per_hour": 0.252,
+   "vcpu": 4
+  },
+  "r5.12xlarge": {
+   "description": "$3.648 per On Demand Linux r5.12xlarge Instance Hour",
+   "memory_gib": 384.0,
+   "sku": "W9PERBS3HNCYG24V",
+   "usd_per_hour": 3.648,
+   "vcpu": 48
+  },
+  "r5.16xlarge": {
+   "description": "$4.864 per On Demand Linux r5.16xlarge Instance Hour",
+   "memory_gib": 512.0,
+   "sku": "FNWABAQZP6SKB2RX",
+   "usd_per_hour": 4.864,
+   "vcpu": 64
+  },
+  "r5.24xlarge": {
+   "description": "$7.296 per On Demand Linux r5.24xlarge Instance Hour",
+   "memory_gib": 768.0,
+   "sku": "6RUYYZGJBW84VYS7",
+   "usd_per_hour": 7.296,
+   "vcpu": 96
+  },
+  "r5.2xlarge": {
+   "description": "$0.608 per On Demand Linux r5.2xlarge Instance Hour",
+   "memory_gib": 64.0,
+   "sku": "PFR4QPKAXZGSYVUJ",
+   "usd_per_hour": 0.608,
+   "vcpu": 8
+  },
+  "r5.4xlarge": {
+   "description": "$1.216 per On Demand Linux r5.4xlarge Instance Hour",
+   "memory_gib": 128.0,
+   "sku": "KUS5SQY2F9PHU9VP",
+   "usd_per_hour": 1.216,
+   "vcpu": 16
+  },
+  "r5.8xlarge": {
+   "description": "$2.432 per On Demand Linux r5.8xlarge Instance Hour",
+   "memory_gib": 256.0,
+   "sku": "44442Y2FWKN4DQSR",
+   "usd_per_hour": 2.432,
+   "vcpu": 32
+  },
+  "r5.large": {
+   "description": "$0.152 per On Demand Linux r5.large Instance Hour",
+   "memory_gib": 16.0,
+   "sku": "VZZ9GJS4VK57MMFZ",
+   "usd_per_hour": 0.152,
+   "vcpu": 2
+  },
+  "r5.xlarge": {
+   "description": "$0.304 per On Demand Linux r5.xlarge Instance Hour",
+   "memory_gib": 32.0,
+   "sku": "EY62CYQXS87M3BAE",
+   "usd_per_hour": 0.304,
+   "vcpu": 4
+  },
+  "r6g.12xlarge": {
+   "description": "$2.9184 per On Demand Linux r6g.12xlarge Instance Hour",
+   "memory_gib": 384.0,
+   "sku": "CJP2MMP9M5FWMC8W",
+   "usd_per_hour": 2.9184,
+   "vcpu": 48
+  },
+  "r6g.16xlarge": {
+   "description": "$3.8912 per On Demand Linux r6g.16xlarge Instance Hour",
+   "memory_gib": 512.0,
+   "sku": "ETGC5PFUDAP5EZSV",
+   "usd_per_hour": 3.8912,
+   "vcpu": 64
+  },
+  "r6g.2xlarge": {
+   "description": "$0.4864 per On Demand Linux r6g.2xlarge Instance Hour",
+   "memory_gib": 64.0,
+   "sku": "NH57TGCHRJ592WNB",
+   "usd_per_hour": 0.4864,
+   "vcpu": 8
+  },
+  "r6g.4xlarge": {
+   "description": "$0.9728 per On Demand Linux r6g.4xlarge Instance Hour",
+   "memory_gib": 128.0,
+   "sku": "QT69WWY3ZFNSNTQS",
+   "usd_per_hour": 0.9728,
+   "vcpu": 16
+  },
+  "r6g.8xlarge": {
+   "description": "$1.9456 per On Demand Linux r6g.8xlarge Instance Hour",
+   "memory_gib": 256.0,
+   "sku": "JZ46U5JEJNE956G9",
+   "usd_per_hour": 1.9456,
+   "vcpu": 32
+  },
+  "r6g.large": {
+   "description": "$0.1216 per On Demand Linux r6g.large Instance Hour",
+   "memory_gib": 16.0,
+   "sku": "VV9GDUG5QM2G5X53",
+   "usd_per_hour": 0.1216,
+   "vcpu": 2
+  },
+  "r6g.medium": {
+   "description": "$0.0608 per On Demand Linux r6g.medium Instance Hour",
+   "memory_gib": 8.0,
+   "sku": "2H24Y65UJ5WCQGTN",
+   "usd_per_hour": 0.0608,
+   "vcpu": 1
+  },
+  "r6g.xlarge": {
+   "description": "$0.2432 per On Demand Linux r6g.xlarge Instance Hour",
+   "memory_gib": 32.0,
+   "sku": "JCG5J3T494SSXSEQ",
+   "usd_per_hour": 0.2432,
+   "vcpu": 4
+  },
+  "r6i.12xlarge": {
+   "description": "$3.648 per On Demand Linux r6i.12xlarge Instance Hour",
+   "memory_gib": 384.0,
+   "sku": "GV4BRGQU5S4KFNH6",
+   "usd_per_hour": 3.648,
+   "vcpu": 48
+  },
+  "r6i.16xlarge": {
+   "description": "$4.864 per On Demand Linux r6i.16xlarge Instance Hour",
+   "memory_gib": 512.0,
+   "sku": "94XMAEP7U9CHRHBM",
+   "usd_per_hour": 4.864,
+   "vcpu": 64
+  },
+  "r6i.24xlarge": {
+   "description": "$7.296 per On Demand Linux r6i.24xlarge Instance Hour",
+   "memory_gib": 768.0,
+   "sku": "PUFZG9TWBMBZA38A",
+   "usd_per_hour": 7.296,
+   "vcpu": 96
+  },
+  "r6i.2xlarge": {
+   "description": "$0.608 per On Demand Linux r6i.2xlarge Instance Hour",
+   "memory_gib": 64.0,
+   "sku": "CNPX9TJTZKJEPBKE",
+   "usd_per_hour": 0.608,
+   "vcpu": 8
+  },
+  "r6i.32xlarge": {
+   "description": "$9.728 per On Demand Linux r6i.32xlarge Instance Hour",
+   "memory_gib": 1024.0,
+   "sku": "Z9N5NCN9YCA9SWAQ",
+   "usd_per_hour": 9.728,
+   "vcpu": 128
+  },
+  "r6i.4xlarge": {
+   "description": "$1.216 per On Demand Linux r6i.4xlarge Instance Hour",
+   "memory_gib": 128.0,
+   "sku": "Z3346Y4G2DEQYBBS",
+   "usd_per_hour": 1.216,
+   "vcpu": 16
+  },
+  "r6i.8xlarge": {
+   "description": "$2.432 per On Demand Linux r6i.8xlarge Instance Hour",
+   "memory_gib": 256.0,
+   "sku": "KDZ32FGH7DK64EA7",
+   "usd_per_hour": 2.432,
+   "vcpu": 32
+  },
+  "r6i.large": {
+   "description": "$0.152 per On Demand Linux r6i.large Instance Hour",
+   "memory_gib": 16.0,
+   "sku": "2WH64NHH85N4AQEV",
+   "usd_per_hour": 0.152,
+   "vcpu": 2
+  },
+  "r6i.xlarge": {
+   "description": "$0.304 per On Demand Linux r6i.xlarge Instance Hour",
+   "memory_gib": 32.0,
+   "sku": "AK8BAMEQEZJZ4C2A",
+   "usd_per_hour": 0.304,
+   "vcpu": 4
+  },
+  "r7g.12xlarge": {
+   "description": "$3.1008 per On Demand Linux r7g.12xlarge Instance Hour",
+   "memory_gib": 384.0,
+   "sku": "6SN5W67SWN8U7QVT",
+   "usd_per_hour": 3.1008,
+   "vcpu": 48
+  },
+  "r7g.16xlarge": {
+   "description": "$4.1344 per On Demand Linux r7g.16xlarge Instance Hour",
+   "memory_gib": 512.0,
+   "sku": "HZSYJS7GY4Q2H3A9",
+   "usd_per_hour": 4.1344,
+   "vcpu": 64
+  },
+  "r7g.2xlarge": {
+   "description": "$0.5168 per On Demand Linux r7g.2xlarge Instance Hour",
+   "memory_gib": 64.0,
+   "sku": "EA6UN37KPQCFF5SJ",
+   "usd_per_hour": 0.5168,
+   "vcpu": 8
+  },
+  "r7g.4xlarge": {
+   "description": "$1.0336 per On Demand Linux r7g.4xlarge Instance Hour",
+   "memory_gib": 128.0,
+   "sku": "FPPW4TN9YGDCC3DA",
+   "usd_per_hour": 1.0336,
+   "vcpu": 16
+  },
+  "r7g.8xlarge": {
+   "description": "$2.0672 per On Demand Linux r7g.8xlarge Instance Hour",
+   "memory_gib": 256.0,
+   "sku": "ZFS37TJVE65EGPCP",
+   "usd_per_hour": 2.0672,
+   "vcpu": 32
+  },
+  "r7g.large": {
+   "description": "$0.1292 per On Demand Linux r7g.large Instance Hour",
+   "memory_gib": 16.0,
+   "sku": "EH27H5J5C6FUFBFV",
+   "usd_per_hour": 0.1292,
+   "vcpu": 2
+  },
+  "r7g.medium": {
+   "description": "$0.0646 per On Demand Linux r7g.medium Instance Hour",
+   "memory_gib": 8.0,
+   "sku": "T7SV4DFDDBE39S7V",
+   "usd_per_hour": 0.0646,
+   "vcpu": 1
+  },
+  "r7g.xlarge": {
+   "description": "$0.2584 per On Demand Linux r7g.xlarge Instance Hour",
+   "memory_gib": 32.0,
+   "sku": "BUXA4QQ29Y4CAHVY",
+   "usd_per_hour": 0.2584,
+   "vcpu": 4
+  },
+  "r7i.12xlarge": {
+   "description": "$3.8304 per On Demand Linux r7i.12xlarge Instance Hour",
+   "memory_gib": 384.0,
+   "sku": "RNSA4WURCZXJ3FGA",
+   "usd_per_hour": 3.8304,
+   "vcpu": 48
+  },
+  "r7i.16xlarge": {
+   "description": "$5.1072 per On Demand Linux r7i.16xlarge Instance Hour",
+   "memory_gib": 512.0,
+   "sku": "M42UV3RPT4W5T6QH",
+   "usd_per_hour": 5.1072,
+   "vcpu": 64
+  },
+  "r7i.24xlarge": {
+   "description": "$7.6608 per On Demand Linux r7i.24xlarge Instance Hour",
+   "memory_gib": 768.0,
+   "sku": "QJWZ35DBRD746KWM",
+   "usd_per_hour": 7.6608,
+   "vcpu": 96
+  },
+  "r7i.2xlarge": {
+   "description": "$0.6384 per On Demand Linux r7i.2xlarge Instance Hour",
+   "memory_gib": 64.0,
+   "sku": "GG5PSHS6FEBMCFE5",
+   "usd_per_hour": 0.6384,
+   "vcpu": 8
+  },
+  "r7i.48xlarge": {
+   "description": "$15.3216 per On Demand Linux r7i.48xlarge Instance Hour",
+   "memory_gib": 1536.0,
+   "sku": "UY9M9JPKBS9CCCCA",
+   "usd_per_hour": 15.3216,
+   "vcpu": 192
+  },
+  "r7i.4xlarge": {
+   "description": "$1.2768 per On Demand Linux r7i.4xlarge Instance Hour",
+   "memory_gib": 128.0,
+   "sku": "MDSURKUEG6V5QMAQ",
+   "usd_per_hour": 1.2768,
+   "vcpu": 16
+  },
+  "r7i.8xlarge": {
+   "description": "$2.5536 per On Demand Linux r7i.8xlarge Instance Hour",
+   "memory_gib": 256.0,
+   "sku": "326HNBJ98KRPFAJN",
+   "usd_per_hour": 2.5536,
+   "vcpu": 32
+  },
+  "r7i.large": {
+   "description": "$0.1596 per On Demand Linux r7i.large Instance Hour",
+   "memory_gib": 16.0,
+   "sku": "QGM6Q84EPHM2XN3Z",
+   "usd_per_hour": 0.1596,
+   "vcpu": 2
+  },
+  "r7i.xlarge": {
+   "description": "$0.3192 per On Demand Linux r7i.xlarge Instance Hour",
+   "memory_gib": 32.0,
+   "sku": "VQ8MRBT52E53PXDD",
+   "usd_per_hour": 0.3192,
+   "vcpu": 4
+  },
+  "t2.2xlarge": {
+   "description": "$0.4672 per On Demand Linux t2.2xlarge Instance Hour",
+   "memory_gib": 32.0,
+   "sku": "2S29GABT3GMS28E4",
+   "usd_per_hour": 0.4672,
+   "vcpu": 8
+  },
+  "t2.large": {
+   "description": "$0.1168 per On Demand Linux t2.large Instance Hour",
+   "memory_gib": 8.0,
+   "sku": "UYUWYNASFB3J75S6",
+   "usd_per_hour": 0.1168,
+   "vcpu": 2
+  },
+  "t2.medium": {
+   "description": "$0.0584 per On Demand Linux t2.medium Instance Hour",
+   "memory_gib": 4.0,
+   "sku": "J23MFJ7UXYN9HFKS",
+   "usd_per_hour": 0.0584,
+   "vcpu": 2
+  },
+  "t2.micro": {
+   "description": "$0.0146 per On Demand Linux t2.micro Instance Hour",
+   "memory_gib": 1.0,
+   "sku": "RZV9MRNEARCGY297",
+   "usd_per_hour": 0.0146,
+   "vcpu": 1
+  },
+  "t2.nano": {
+   "description": "$0.0073 per On Demand Linux t2.nano Instance Hour",
+   "memory_gib": 0.5,
+   "sku": "T2PU2JF8K7NGF3AH",
+   "usd_per_hour": 0.0073,
+   "vcpu": 1
+  },
+  "t2.small": {
+   "description": "$0.0292 per On Demand Linux t2.small Instance Hour",
+   "memory_gib": 2.0,
+   "sku": "7QHAUE39SCU6N9N9",
+   "usd_per_hour": 0.0292,
+   "vcpu": 1
+  },
+  "t2.xlarge": {
+   "description": "$0.2336 per On Demand Linux t2.xlarge Instance Hour",
+   "memory_gib": 16.0,
+   "sku": "K69TGQ7NEKQKXKHH",
+   "usd_per_hour": 0.2336,
+   "vcpu": 4
+  },
+  "t3.2xlarge": {
+   "description": "$0.4224 per On Demand Linux t3.2xlarge Instance Hour",
+   "memory_gib": 32.0,
+   "sku": "JHZ3DBAFAFZ85KBQ",
+   "usd_per_hour": 0.4224,
+   "vcpu": 8
+  },
+  "t3.large": {
+   "description": "$0.1056 per On Demand Linux t3.large Instance Hour",
+   "memory_gib": 8.0,
+   "sku": "VKXHWF4ZU9QPYD4Q",
+   "usd_per_hour": 0.1056,
+   "vcpu": 2
+  },
+  "t3.medium": {
+   "description": "$0.0528 per On Demand Linux t3.medium Instance Hour",
+   "memory_gib": 4.0,
+   "sku": "USWP83ASNCY4BSQF",
+   "usd_per_hour": 0.0528,
+   "vcpu": 2
+  },
+  "t3.micro": {
+   "description": "$0.0132 per On Demand Linux t3.micro Instance Hour",
+   "memory_gib": 1.0,
+   "sku": "QSDQ6KJH7YR3M6U3",
+   "usd_per_hour": 0.0132,
+   "vcpu": 2
+  },
+  "t3.nano": {
+   "description": "$0.0066 per On Demand Linux t3.nano Instance Hour",
+   "memory_gib": 0.5,
+   "sku": "BJWSEGCHDKR6J3A8",
+   "usd_per_hour": 0.0066,
+   "vcpu": 2
+  },
+  "t3.small": {
+   "description": "$0.0264 per On Demand Linux t3.small Instance Hour",
+   "memory_gib": 2.0,
+   "sku": "XRPWTR8AKRN468DK",
+   "usd_per_hour": 0.0264,
+   "vcpu": 2
+  },
+  "t3.xlarge": {
+   "description": "$0.2112 per On Demand Linux t3.xlarge Instance Hour",
+   "memory_gib": 16.0,
+   "sku": "3ZNQXWH5NAXEF2JK",
+   "usd_per_hour": 0.2112,
+   "vcpu": 4
+  },
+  "t3a.2xlarge": {
+   "description": "$0.3776 per On Demand Linux t3a.2xlarge Instance Hour",
+   "memory_gib": 32.0,
+   "sku": "MPAENH8EXQYU7NF4",
+   "usd_per_hour": 0.3776,
+   "vcpu": 8
+  },
+  "t3a.large": {
+   "description": "$0.0944 per On Demand Linux t3a.large Instance Hour",
+   "memory_gib": 8.0,
+   "sku": "TCNC2G9SYYFMHZBA",
+   "usd_per_hour": 0.0944,
+   "vcpu": 2
+  },
+  "t3a.medium": {
+   "description": "$0.0472 per On Demand Linux t3a.medium Instance Hour",
+   "memory_gib": 4.0,
+   "sku": "8P2QTQHN4GNEZMKH",
+   "usd_per_hour": 0.0472,
+   "vcpu": 2
+  },
+  "t3a.micro": {
+   "description": "$0.0118 per On Demand Linux t3a.micro Instance Hour",
+   "memory_gib": 1.0,
+   "sku": "XJCZNGBHQ4URRV67",
+   "usd_per_hour": 0.0118,
+   "vcpu": 2
+  },
+  "t3a.nano": {
+   "description": "$0.0059 per On Demand Linux t3a.nano Instance Hour",
+   "memory_gib": 0.5,
+   "sku": "5S8CWFNMNH323ENK",
+   "usd_per_hour": 0.0059,
+   "vcpu": 2
+  },
+  "t3a.small": {
+   "description": "$0.0236 per On Demand Linux t3a.small Instance Hour",
+   "memory_gib": 2.0,
+   "sku": "2VC9VZF99YQ757M2",
+   "usd_per_hour": 0.0236,
+   "vcpu": 2
+  },
+  "t3a.xlarge": {
+   "description": "$0.1888 per On Demand Linux t3a.xlarge Instance Hour",
+   "memory_gib": 16.0,
+   "sku": "M6D89MRWKYMRN2ZT",
+   "usd_per_hour": 0.1888,
+   "vcpu": 4
+  },
+  "t4g.2xlarge": {
+   "description": "$0.3392 per On Demand Linux t4g.2xlarge Instance Hour",
+   "memory_gib": 32.0,
+   "sku": "UKUSMKQNH28UJXNK",
+   "usd_per_hour": 0.3392,
+   "vcpu": 8
+  },
+  "t4g.large": {
+   "description": "$0.0848 per On Demand Linux t4g.large Instance Hour",
+   "memory_gib": 8.0,
+   "sku": "WZRGE9HRU7P4VJB6",
+   "usd_per_hour": 0.0848,
+   "vcpu": 2
+  },
+  "t4g.medium": {
+   "description": "$0.0424 per On Demand Linux t4g.medium Instance Hour",
+   "memory_gib": 4.0,
+   "sku": "PHK9B7XN4EQWDWPJ",
+   "usd_per_hour": 0.0424,
+   "vcpu": 2
+  },
+  "t4g.micro": {
+   "description": "$0.0106 per On Demand Linux t4g.micro Instance Hour",
+   "memory_gib": 1.0,
+   "sku": "KVDBNHWN4332K9WE",
+   "usd_per_hour": 0.0106,
+   "vcpu": 2
+  },
+  "t4g.nano": {
+   "description": "$0.0053 per On Demand Linux t4g.nano Instance Hour",
+   "memory_gib": 0.5,
+   "sku": "YNP87TGG5MUZDAE6",
+   "usd_per_hour": 0.0053,
+   "vcpu": 2
+  },
+  "t4g.small": {
+   "description": "$0.0212 per On Demand Linux t4g.small Instance Hour",
+   "memory_gib": 2.0,
+   "sku": "MZGPYWV687EP4MDV",
+   "usd_per_hour": 0.0212,
+   "vcpu": 2
+  },
+  "t4g.xlarge": {
+   "description": "$0.1696 per On Demand Linux t4g.xlarge Instance Hour",
+   "memory_gib": 16.0,
+   "sku": "Z7DW3GQ8AYNZ7URS",
+   "usd_per_hour": 0.1696,
+   "vcpu": 4
+  }
+ },
+ "other": {
+  "alb_hour": {
+   "description": "$0.0252 per Application LoadBalancer-hour (or partial hour)",
+   "sku": "UXD3JNG6UAM79CW6",
+   "unit": "Hrs",
+   "usd": 0.0252
+  },
+  "ebs_gp2_gb_month": {
+   "description": "$0.12 per GB-month of General Purpose SSD (gp2) provisioned storage - Asia Pacific (Singapore)",
+   "sku": "KVW47BDJMV6V4TYA",
+   "unit": "GB-Mo",
+   "usd": 0.12
+  },
+  "ebs_gp3_gb_month": {
+   "description": "$0.096 per GB-month of General Purpose (gp3) provisioned storage - Asia Pacific (Singapore)",
+   "sku": "X8SY8CJFS8WV7VQN",
+   "unit": "GB-Mo",
+   "usd": 0.096
+  },
+  "ebs_gp3_iops_month": {
+   "description": "$0.006 per provisioned IOPS-month of gp3 - Asia Pacific (Singapore)",
+   "sku": "2E2UPG87QNW3YXTR",
+   "unit": "IOPS-Mo",
+   "usd": 0.006
+  },
+  "ebs_gp3_mbps_month": {
+   "description": "$0.048 per provisioned MiBps-month of gp3 - Asia Pacific (Singapore)",
+   "sku": "KCVPP3N98SG7VR3P",
+   "unit": "MiBps-Mo",
+   "usd": 0.048
+  },
+  "ebs_sc1_gb_month": {
+   "description": "$0.018 per GB-month of Cold HDD (sc1) provisioned storage - Asia Pacific (Singapore)",
+   "sku": "S6BVKPRUGQXXR3RU",
+   "unit": "GB-Mo",
+   "usd": 0.018
+  },
+  "ebs_snapshot_gb_month": {
+   "description": "$0.05 per GB-Month of snapshot data stored - Asia Pacific (Singapore)",
+   "sku": "5JKF9WXGUTYXYKXH",
+   "unit": "GB-Mo",
+   "usd": 0.05
+  },
+  "ebs_st1_gb_month": {
+   "description": "$0.054 per GB-month of Throughput Optimized HDD (st1) provisioned storage - Asia Pacific (Singapore)",
+   "sku": "VWJ76A84ZUYMWZ43",
+   "unit": "GB-Mo",
+   "usd": 0.054
+  },
+  "ebs_standard_gb_month": {
+   "description": "$0.08 per GB-month of Magnetic provisioned storage - Asia Pacific (Singapore)",
+   "sku": "NKUJZ7NNK6F9RDAB",
+   "unit": "GB-Mo",
+   "usd": 0.08
+  },
+  "nat_gateway_hour": {
+   "description": "$0.059 per NAT Gateway Hour",
+   "sku": "98TA3WPUP3A4AH4Y",
+   "unit": "Hrs",
+   "usd": 0.059
+  },
+  "nlb_hour": {
+   "description": "$0.0252 per Network LoadBalancer-hour (or partial hour)",
+   "sku": "WUD77WXSFRU628UM",
+   "unit": "Hrs",
+   "usd": 0.0252
+  },
+  "public_ipv4_idle_hour": {
+   "description": "$0.005 per Idle public IPv4 address per hour",
+   "sku": "6H23B5MFAG22ZMYA",
+   "unit": "Hrs",
+   "usd": 0.005
+  },
+  "public_ipv4_inuse_hour": {
+   "description": "$0.005 per In-use public IPv4 address per hour",
+   "sku": "C8D8VMQRDHMB9KRU",
+   "unit": "Hrs",
+   "usd": 0.005
+  }
+ },
+ "price_list_version": "20261124231417",
+ "region": "ap-southeast-1"
+}
